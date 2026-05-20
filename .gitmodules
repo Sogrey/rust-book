@@ -1,0 +1,3 @@
+[submodule "logeye"]
+	path = logeye
+	url = git@github.com:Sogrey/logeye.git
