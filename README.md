@@ -41,11 +41,11 @@
 
 | 章节 | 标题 | 内容概要 | 文件 |
 |------|------|----------|------|
-| 第6章 | 集合数据类型 | Vector、String、HashMap、实战：CLI待办事项 | part2/06-collections.md |
-| 第7章 | 错误处理 | Result与可恢复错误、panic!与不可恢复错误、自定义错误类型 | part2/07-error-handling.md |
-| 第8章 | 泛型与 Trait | 泛型数据类型、Trait定义共享行为、trait对象、常用标准库Trait | part2/08-generics-traits.md |
-| 第9章 | 生命周期 | 生命周期注解、函数中的生命周期、结构体中的生命周期、省略规则 | part2/09-lifetimes.md |
-| 第10章 | 自动化测试 | 编写测试、测试组织、集成测试、TDD实践 | part2/10-testing.md |
+| 第6章 | 集合数据类型 | Vector、String、HashMap、实战：CLI待办事项 | [part2/06-collections.md](part2/06-collections.md) |
+| 第7章 | 错误处理 | Result与可恢复错误、panic!与不可恢复错误、自定义错误类型 | [part2/07-error-handling.md](part2/07-error-handling.md) |
+| 第8章 | 泛型与 Trait | 泛型数据类型、Trait定义共享行为、trait对象、常用标准库Trait | [part2/08-generics-traits.md](part2/08-generics-traits.md) |
+| 第9章 | 生命周期 | 生命周期注解、函数中的生命周期、结构体中的生命周期、省略规则 | [part2/09-lifetimes.md](part2/09-lifetimes.md) |
+| 第10章 | 自动化测试 | 编写测试、测试组织、集成测试、TDD实践 | [part2/10-testing.md](part2/10-testing.md) |
 
 ---
 
